@@ -1,0 +1,37 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Pharmatel.Desktop.RegisterWindow"
+        Title="Register"
+        Width="600"
+        Height="700">
+
+  <Grid ColumnDefinitions="*,5*,*" RowDefinitions="3*,2*,*,2*,*,2*,*,2*,*,2*,*,2*,*,2*,*,2*,*,2*,*,2*,*">
+        <Label Foreground="#0A7EA4" FontWeight="Bold" FontSize="50" Grid.Column="1" Grid.Row="0" HorizontalAlignment="Center" VerticalAlignment="Center" VerticalContentAlignment="Stretch">
+            Pharmatel
+        </Label>
+
+        <TextBox VerticalContentAlignment="Center" CornerRadius="10" Name="txtUser" PlaceholderText="Username" Grid.Column="1" Grid.Row="3">
+        </TextBox>
+        <TextBox VerticalContentAlignment="Center" CornerRadius="10" Name="txtPass" PlaceholderText="Password" PasswordChar="*" Grid.Column="1" Grid.Row="5">
+        </TextBox>
+        <TextBox VerticalContentAlignment="Center" CornerRadius="10" Name="txtEmail" PlaceholderText="Email" Grid.Column="1" Grid.Row="7">
+        </TextBox>
+        <TextBox VerticalContentAlignment="Center" CornerRadius="10" Name="txtPhone" PlaceholderText="Phone Number" Grid.Column="1" Grid.Row="9">
+        </TextBox>
+        <TextBox VerticalContentAlignment="Center"  CornerRadius="10" Name="txtPharmacy" PlaceholderText="Pharmacy Name" Grid.Column="1" Grid.Row="11">
+        </TextBox>
+        <TextBox VerticalContentAlignment="Center" CornerRadius="10" Name="txtPharmacist" PlaceholderText="Pharmacist Name" Grid.Column="1" Grid.Row="13">
+        </TextBox>
+        <TextBox VerticalContentAlignment="Center"  CornerRadius="10" Name="txtLat" PlaceholderText="Latitude" Grid.Column="1" Grid.Row="15">
+        </TextBox>
+        <TextBox VerticalContentAlignment="Center" CornerRadius="10" Name="txtLng" PlaceholderText="Longitude" Grid.Column="1" Grid.Row="17">
+        </TextBox>
+        <Button Click="BtnRegiterClick" Background="#0A7EA4" CornerRadius="10" Name="btnRegister" Grid.Column="1" Grid.Row="19" HorizontalAlignment="Center" VerticalAlignment="Center">
+            Register
+        </Button>
+
+    </Grid>
+</Window>
