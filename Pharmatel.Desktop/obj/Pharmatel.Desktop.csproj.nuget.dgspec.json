@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\VS Code Projects\\Pharmatel.Desktop\\Pharmatel.Desktop\\Pharmatel.Desktop.csproj": {}
+    "D:\\VS Code Projects\\Pharmatel.Desktop\\Pharmatel.Desktop\\Pharmatel.Desktop.csproj": {}
   },
   "projects": {
-    "d:\\VS Code Projects\\Pharmatel.Desktop\\Pharmatel.Desktop\\Pharmatel.Desktop.csproj": {
+    "D:\\VS Code Projects\\Pharmatel.Desktop\\Pharmatel.Desktop\\Pharmatel.Desktop.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\VS Code Projects\\Pharmatel.Desktop\\Pharmatel.Desktop\\Pharmatel.Desktop.csproj",
+        "projectUniqueName": "D:\\VS Code Projects\\Pharmatel.Desktop\\Pharmatel.Desktop\\Pharmatel.Desktop.csproj",
         "projectName": "Pharmatel.Desktop",
-        "projectPath": "d:\\VS Code Projects\\Pharmatel.Desktop\\Pharmatel.Desktop\\Pharmatel.Desktop.csproj",
+        "projectPath": "D:\\VS Code Projects\\Pharmatel.Desktop\\Pharmatel.Desktop\\Pharmatel.Desktop.csproj",
         "packagesPath": "C:\\Users\\MEDIA\\.nuget\\packages\\",
-        "outputPath": "d:\\VS Code Projects\\Pharmatel.Desktop\\Pharmatel.Desktop\\obj\\",
+        "outputPath": "D:\\VS Code Projects\\Pharmatel.Desktop\\Pharmatel.Desktop\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

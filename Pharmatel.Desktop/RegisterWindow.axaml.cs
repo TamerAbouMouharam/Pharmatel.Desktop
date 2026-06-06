@@ -42,7 +42,7 @@ public partial class RegisterWindow : Window
 
         HttpResponseMessage response = await new HttpClient().SendAsync(request);
 
-        if(response.StatusCode != System.Net.HttpStatusCode.Created)
+        if(response.StatusCode == System.Net.HttpStatusCode.Created)
         {
             var result = await MessageBoxManager.GetMessageBoxStandard("Ok", "Registration Completed Succesfully, Do You Want to Login Now?", ButtonEnum.YesNo).ShowAsync();
             if(result == ButtonResult.Yes)
@@ -54,5 +54,7 @@ public partial class RegisterWindow : Window
             this.Close();
             return;
         }
+        
+        await MessageBoxManager.GetMessageBoxStandard("Error", "Something gone wrong...", ButtonEnum.Ok).ShowAsync();
     }
 }

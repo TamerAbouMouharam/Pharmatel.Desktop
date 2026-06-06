@@ -4,8 +4,63 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="Pharmatel.Desktop.Dashboard"
-        Title="Dashboard">
-  <StackPanel>
-    <Label HorizontalAlignment="Center" Name="lblTitle" Loaded="LblTitleLoaded"></Label>
+        Title="Pharmatel"
+        FlowDirection="RightToLeft"
+        Width="1500"
+        Height="800"
+        WindowStartupLocation="CenterScreen"
+        WindowState="Maximized">
+
+  <StackPanel Orientation="Vertical">
+
+    <Label FontWeight="Bold" Foreground="#0A7EA4" FontSize="40" HorizontalAlignment="Center" Name="lblTitle" Loaded="LblTitleLoaded">
+    </Label>
+
+    <Grid Margin="10" ColumnDefinitions="*,*">
+      <Border Background="#0ABBDD" HorizontalAlignment="Stretch" Grid.Column="0" BorderThickness="2" BorderBrush="#0A7EA4" CornerRadius="14">
+        <StackPanel Orientation="Vertical" Margin="10">
+
+          <Label FontWeight="Bold" Foreground="#0A7EA4" HorizontalContentAlignment="Center">إضافة وصفة</Label>
+
+          <TextBox Margin="4" HorizontalContentAlignment="Center" Name="txtPatient" PlaceholderText="اسم المستخدم الخاص بالمريض" CornerRadius="10">
+          </TextBox>
+
+          <TextBox Margin="4" HorizontalContentAlignment="Center" Name="txtMedicine" PlaceholderText="اسم الدواء" CornerRadius="10">
+          </TextBox>
+
+          <TextBox Margin="4" HorizontalContentAlignment="Center" Name="txtDose" PlaceholderText="الجرعة" CornerRadius="10">
+          </TextBox>
+
+          <TextBox Margin="4" HorizontalContentAlignment="Center" Name="txtFrequency" PlaceholderText="التكرار" CornerRadius="10">
+          </TextBox>
+
+          <StackPanel Margin="4" HorizontalAlignment="Center" Orientation="Horizontal">
+
+            <Label>من: </Label>
+
+            <StackPanel Orientation="Vertical">
+              <DatePicker HorizontalAlignment="Stretch" Margin="4" Name="startDate" CornerRadius="10"></DatePicker>
+              <TimePicker HorizontalAlignment="Stretch" Margin="4" Name="startTime" CornerRadius="10"></TimePicker>
+            </StackPanel>
+
+            <Label>حتى: </Label>
+
+            <StackPanel Orientation="Vertical">
+              <DatePicker HorizontalAlignment="Stretch" Margin="4" Name="endDate" CornerRadius="10"></DatePicker>
+              <TimePicker HorizontalAlignment="Stretch" Margin="4" Name="endTime" CornerRadius="10"></TimePicker>
+            </StackPanel>
+          </StackPanel>
+
+          <TextBox Margin="4" HorizontalContentAlignment="Center" Name="txtFoodRequirements" PlaceholderText="ملاحظات حول تأثير الطعام على الدواء" CornerRadius="10" MinLines="5">
+          </TextBox>
+
+          <CheckBox HorizontalAlignment="Center" Name="IsByPharmacist">تم إصدارها من قبل الصيدلي</CheckBox>
+
+          <Button Click="BtnAddClick" Background="#0A7EA4" Foreground="White" Margin="4" HorizontalAlignment="Center" HorizontalContentAlignment="Center" Name="btnAdd" CornerRadius="10">إضافة</Button>
+        </StackPanel>
+      </Border>
+    </Grid>
+
+
   </StackPanel>
 </Window>

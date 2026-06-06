@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "R5pOE29DZdU=",
+  "dgSpecHash": "55W1cWlA0u8=",
   "success": true,
-  "projectFilePath": "d:\\VS Code Projects\\Pharmatel.Desktop\\Pharmatel.Desktop\\Pharmatel.Desktop.csproj",
+  "projectFilePath": "D:\\VS Code Projects\\Pharmatel.Desktop\\Pharmatel.Desktop\\Pharmatel.Desktop.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\MEDIA\\.nuget\\packages\\avalonia\\12.0.1\\avalonia.12.0.1.nupkg.sha512",
     "C:\\Users\\MEDIA\\.nuget\\packages\\avalonia.angle.windows.natives\\2.1.25547.20250602\\avalonia.angle.windows.natives.2.1.25547.20250602.nupkg.sha512",

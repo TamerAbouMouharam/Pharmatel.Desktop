@@ -6,23 +6,25 @@
         x:Class="Pharmatel.Desktop.MainWindow"
         Title="Pharmatel"
         Width="400"
-        Height="450">
+        Height="450"
+        WindowStartupLocation="CenterScreen"
+        FlowDirection="RightToLeft">
         
     <Grid ColumnDefinitions="*,5*,*" RowDefinitions="3*,2*,2*,*,3*">
         <Label Foreground="#0A7EA4" FontWeight="Bold" FontSize="50" Grid.Column="1" Grid.Row="0" HorizontalAlignment="Center" VerticalAlignment="Center" VerticalContentAlignment="Stretch">
             Pharmatel
         </Label>
 
-        <TextBox Name="txtUser" CornerRadius="10" PlaceholderText="Username" Grid.Column="1" Grid.Row="1" HorizontalAlignment="Stretch" VerticalAlignment="Center">
+        <TextBox Name="txtUser" HorizontalContentAlignment="Center" CornerRadius="10" PlaceholderText="اسم المستخدم" Grid.Column="1" Grid.Row="1" HorizontalAlignment="Stretch" VerticalAlignment="Center">
         </TextBox>
 
-        <TextBox Name="txtPass" CornerRadius="10" PlaceholderText="Password" PasswordChar="*" Grid.Column="1" Grid.Row="2" HorizontalAlignment="Stretch" VerticalAlignment="Center">
+        <TextBox Name="txtPass" HorizontalContentAlignment="Center" CornerRadius="10" PlaceholderText="كلمة المرور" PasswordChar="*" Grid.Column="1" Grid.Row="2" HorizontalAlignment="Stretch" VerticalAlignment="Center">
         </TextBox>
 
         <Button Click="BtnLoginClick" Name="btnLogin" Width="200" Foreground="White" Background="#0A7EA4" CornerRadius="10" Grid.Column="1" Grid.Row="3" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center">
-            Login
+            تسجيل الدخول
         </Button>
 
-        <Button Background="Transparent" BorderBrush="#0A7EA4" Click="BtnSignupClick" Foreground="#0A7EBF" Grid.Column="1" Grid.Row="4" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center">Signup</Button>
+        <Button Background="Transparent" BorderBrush="#0A7EA4" Click="BtnSignupClick" Foreground="#0A7EBF" Grid.Column="1" Grid.Row="4" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center">إنشاء حساب</Button>
     </Grid>
 </Window>
